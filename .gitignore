@@ -1,0 +1,92 @@
+# === IDE & Editor ===
+.idea/
+_idea/
+.vscode/
+*.swp
+*.swo
+
+# === Python ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Jupyter ===
+.ipynb_checkpoints/
+
+# === Large binary feature files ===
+*.h5
+
+# === NumPy data ===
+*.npy
+
+# === CSV data files ===
+data/**/*.csv
+
+# === Excel data (keep only reference files) ===
+data/**/*.xlsx
+!data/doid.xlsx
+!data/lncRNA-name.xlsx
+results/**/*.xlsx
+plots/**/*.xlsx
+
+# === XLS files ===
+*.xls
+
+# === Sequence data ===
+*.fa
+*.fa.gz
+*.fasta
+
+# === MeSH database ===
+*.json
+*.bin
+
+# === MATLAB data ===
+*.mat
+
+# === Archives ===
+*.zip
+*.gz
+
+# === Generated images (anywhere) ===
+*.png
+*.jpg
+*.eps
+*.pdf
+*.svg
+*.emf
+
+# === Data directory: keep only preprocessing scripts ===
+data/**/*
+!data/**/*.py
+!data/**/*.m
+!data/doid.xlsx
+!data/lncRNA-name.xlsx
+
+# === Oversized data files ===
+plots/pr/CapsNetLDA_0.940.txt
+
+# === Case studies ===
+case_studies/
+
+# === Results & outputs ===
+results/
+
+# === Docs ===
+docs/
+
+# === Word documents ===
+*.docx
+
+# === Experiment tracking ===
+wandb/
+
+# === OS files ===
+.DS_Store
+Thumbs.db
+
+# === Logs & temp ===
+*.log
+nohup.out
+out
