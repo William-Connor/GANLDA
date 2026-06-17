@@ -64,11 +64,11 @@ data/**/*
 !data/doid.xlsx
 !data/lncRNA-name.xlsx
 
-# === Oversized data files ===
-plots/pr/CapsNetLDA_0.940.txt
-
 # === Case studies ===
 case_studies/
+
+# === Plots & figures ===
+plots/
 
 # === Results & outputs ===
 results/
